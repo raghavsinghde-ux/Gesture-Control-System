@@ -1,6 +1,6 @@
 # Neural Gesture Control System 🎮🖐️
 
-A real-time AI-based hand gesture recognition system built using Python, OpenCV, MediaPipe, and PyAutoGUI.
+A real-time hand gesture recognition system built using Python, OpenCV, MediaPipe, and PyAutoGUI.
 
 This project allows users to control media playback and system volume using hand gestures detected through a webcam.
 
@@ -45,7 +45,5 @@ This project allows users to control media playback and system volume using hand
 # 📦 Installation
 
 ## 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/neural-gesture-control-system.git
-cd neural-gesture-control-system
+git clone https://github.com/raghavsinghde-ux/gesture-control-system.git
+cd gesture-control-system
